@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: sovryin-ai
+    runtime: node
+    plan: free
+    rootDir: sovryin-ai
+    buildCommand: echo "No build step needed"
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false

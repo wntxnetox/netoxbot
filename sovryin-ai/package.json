@@ -1,0 +1,15 @@
+{
+  "name": "sovryin-ai",
+  "version": "1.0.0",
+  "description": "SOVRYIN AI — a premium AI chatbot website powered by free AI APIs.",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/smoke.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
