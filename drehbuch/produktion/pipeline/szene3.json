@@ -1,0 +1,46 @@
+{
+  "szene": "E1_S3",
+  "titel": "Szene 3 – Straße vor dem Café (Regen)",
+  "shots": [
+    {
+      "id": "E1_S3_01",
+      "ref": "moustapha_vorher.png",
+      "dauer": 4.5,
+      "bild": "Keep this man's face, glasses and facial hair exactly identical. New scene, wide shot: he walks out of the door of a small Lebanese café onto a wet cobblestone side street, head down, shoulders slumped, wearing a worn oversized grey hoodie and grey sweatpants, wired headphones around his neck, dark shoulder-length messy hair. Behind him in the café doorway a chubby young man with a black buzz cut and stubble beard in a bright red tracksuit jacket follows, holding half a croissant. Light rain, overcast grey sky, small shops with display windows. Photorealistic live-action film still, 35mm, natural skin texture, shallow depth of field, cinematic color grade, no text.",
+      "video": "The man in the grey hoodie walks slowly out of the café toward the camera with his head down. Light rain starts falling and gets heavier, drops splash on the cobblestones. His friend in the red jacket hurries out of the door behind him. Static camera, realistic natural motion, live-action film.",
+      "untertitel": [[2.0, 4.5, "KHALED: Hey, hey! Warte!"]]
+    },
+    {
+      "id": "E1_S3_02",
+      "ref": "moustapha_vorher.png",
+      "dauer": 5.0,
+      "bild": "Keep this man's face, glasses and facial hair exactly identical. New scene, medium two-shot from the front: he walks down a rainy cobblestone street, wet dark shoulder-length hair, grey hoodie, slouched, frustrated expression. Next to him walks a chubby cheerful young man with a black buzz cut, thick stubble beard and a bright red tracksuit jacket, half a croissant in his hand, looking at him encouragingly. Overcast light, rain streaks. Photorealistic live-action film still, 35mm, natural skin texture, shallow depth of field, cinematic color grade, no text.",
+      "video": "Slow tracking shot backward in front of the two men walking through the rain. The man in the red jacket gestures with his croissant and talks enthusiastically, the man in the grey hoodie answers bitterly without looking at him. Natural walking motion, rain falling, realistic live-action.",
+      "untertitel": [[0.0, 1.8, "KHALED: Das war … mutig!"], [1.9, 5.0, "MOUSTAPHA: Das war ein Korb, Khaled. Ein Korb mit Henkel. Mit Schleife."]]
+    },
+    {
+      "id": "E1_S3_03",
+      "ref": "moustapha_vorher.png",
+      "dauer": 4.5,
+      "bild": "Keep this man's face, glasses and facial hair exactly identical. New scene, close-up: he stands in the rain on a European cobblestone street, wet dark messy shoulder-length hair stuck to his forehead, raindrops on his black rectangular glasses, wet worn grey hoodie, frustrated and hurt expression, blurred shops behind him, overcast light. Photorealistic live-action film still, 35mm, natural skin texture, shallow depth of field, cinematic color grade, no text.",
+      "video": "The man stops, throws his hands up slightly in frustration and talks, upset. Subtle handheld camera, rain falling, realistic emotional acting.",
+      "untertitel": [[0.3, 4.5, "MOUSTAPHA: „Ich sehe dich nicht so.“ Wie denn? Was sieht sie denn?"]]
+    },
+    {
+      "id": "E1_S3_04",
+      "ref": "moustapha_vorher.png",
+      "dauer": 4.5,
+      "bild": "Keep this man's face, glasses and facial hair exactly identical. New scene, side view medium shot: he stands still in a wet grey hoodie in front of a large shop display window on a rainy street, turning his head toward the glass. His reflection is visible in the window: slouched, soaked, messy hair. Rain, overcast light. Photorealistic live-action film still, 35mm, natural skin texture, shallow depth of field, cinematic color grade, no text.",
+      "video": "The man slowly turns to face the shop window and looks at his own reflection, his shoulders sinking. Rain runs down the glass. Very slow camera push-in.",
+      "untertitel": []
+    },
+    {
+      "id": "E1_S3_05",
+      "ref": "moustapha_vorher.png",
+      "dauer": 4.5,
+      "bild": "Keep this man's face, glasses and facial hair exactly identical. New scene, shot through rain-streaked shop window glass: his reflection in the glass looking back at himself, black rectangular glasses, wet messy hair, grey hoodie, sad but realizing expression, raindrops on the glass in sharp focus. Photorealistic live-action film still, 35mm, natural skin texture, shallow depth of field, cinematic color grade, no text.",
+      "video": "The man looks at his reflection for a long moment, then quietly exhales and whispers something. Raindrops roll down the glass, focus shifts slightly from the raindrops to his face. Subtle realistic acting.",
+      "untertitel": [[2.0, 4.5, "MOUSTAPHA: … okay. Ich seh's auch."]]
+    }
+  ]
+}
