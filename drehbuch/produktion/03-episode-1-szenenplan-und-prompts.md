@@ -11,7 +11,7 @@ Jede Sequenz hat zwei Prompts:
 
 Clips benennen wie die Sequenz, z. B. `E1_S3_02.mp4`.
 
-**Ref-Bilder** (siehe `01-visuelle-produktionsbibel.md`): `REF_Moustapha_vorher`, `REF_Nour`, `REF_Khaled`, `REF_Samira`, `REF_CaptainMasr_Anzug`.
+**Ref-Bilder** (REF_Nour aus Nours Foto, siehe `01-visuelle-produktionsbibel.md`): `REF_Moustapha_vorher`, `REF_Nour`, `REF_Khaled`, `REF_Samira`, `REF_CaptainMasr_Anzug`.
 
 **Stil-Block** (steht am Ende jedes Bild-Prompts schon mit drin): *photorealistic live-action film still, 35mm, natural skin texture, realistic lighting, shallow depth of field, subtle film grain, warm highlights and teal shadows, 16:9, no text, no watermark*
 
@@ -95,7 +95,7 @@ Slow gentle push-in toward the café entrance, pedestrians walk past, leaves mov
 ### E1_S1_02 · Innen Totale: Nour an der Theke · 6 s · REF_Nour
 🖼
 ```
-Use the uploaded reference photo, keep her face exactly identical. Wide interior shot of a cozy Lebanese café: warm wood counter, espresso machine, glass display with manakish and pastries, hanging plants, warm daylight through large windows. Behind the counter Nour (long dark brown wavy hair half-up, gold hoops, beige barista apron over white t-shirt) steams milk at the espresso machine, smiling. A few customers at tables. photorealistic live-action film still, 35mm, natural skin texture, realistic lighting, shallow depth of field, subtle film grain, warm highlights and teal shadows, 16:9, no text, no watermark
+Use the uploaded reference photo, keep her face exactly identical. Wide interior shot of a cozy Lebanese café: warm wood counter, espresso machine, glass display with manakish and pastries, hanging plants, warm daylight through large windows. Behind the counter Nour (long voluminous wavy honey-brown hair worn loose, gold hoops, beige barista apron over white t-shirt) steams milk at the espresso machine, smiling. A few customers at tables. photorealistic live-action film still, 35mm, natural skin texture, realistic lighting, shallow depth of field, subtle film grain, warm highlights and teal shadows, 16:9, no text, no watermark
 ```
 🎬
 ```

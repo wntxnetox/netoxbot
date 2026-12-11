@@ -11,7 +11,7 @@ Diese Datei ist die verbindliche Optik-Referenz für alle Bilder und Videos. Die
 3. **Kostüm-Blöcke wortgleich kopieren.** Nicht umformulieren.
 4. **Look-Block:** Jeder Bild-Prompt endet mit dem Stil-Block (unten). Damit sehen alle Szenen aus wie aus demselben Film.
 5. **Format:** 16:9 quer, für die ganze Serie gleich.
-6. **Nur Personen zeigen, die zugestimmt haben.** Moustapha und Captain Masr basieren auf euren Fotos. Alle anderen Figuren sind **erfunden** und werden aus Text erzeugt.
+6. **Nur Personen zeigen, die zugestimmt haben.** Moustapha, Captain Masr und Nour basieren auf euren Fotos. Nour basiert auf ihrem Foto. Khaled und Tante Samira sind **erfunden** und werden aus Text erzeugt.
 
 ### Stil-Block (an jeden Bild-Prompt anhängen)
 ```
@@ -101,30 +101,30 @@ a dark backlit silhouette of a man with voluminous curly hair standing on a roof
 
 ---
 
-## 4 · NOUR (erfundene Figur)
+## 4 · NOUR
 
-> Für Nour verwenden wir **kein Foto einer echten Person**. Das hochgeladene Frauenfoto habe ich bewusst nicht übernommen: Realistische KI-Videos einer echten Person, ohne dass sie zugestimmt hat, sind ein Deepfake. Rechtlich ist das in der Schweiz eine Verletzung des Rechts am eigenen Bild. Bei einer Minderjährigen ist es zusätzlich besonders heikel. Nour bekommt deshalb ein eigenes, erfundenes Gesicht.
+**Quelle:** Referenzfoto von Nour (Darstellerin ist volljährig und macht mit).
 
 **Gesichts-Block:**
 ```
-Nour: young woman about 21, warm light-olive skin, long dark brown softly wavy hair worn half-up, hazel eyes, small beauty mark on her right cheek, small gold hoop earrings, friendly natural look, light makeup
+Nour: young woman about 20, fair skin with rosy cheeks, soft oval face, long voluminous wavy honey-brown hair with lighter caramel ends, center part with face-framing curtain layers, worn loose, defined dark eyebrows, dark brown eyes, full lips, natural light makeup
 ```
 
 **Kostüm-Block „Café“ (Ep. 1):**
 ```
-wearing a beige barista apron over a plain white t-shirt
+wearing a beige barista apron over a plain white t-shirt, small gold hoop earrings
 ```
 
 **Kostüm-Block „Eröffnungsfeier“ (Ep. 4–5):**
 ```
-wearing a dark green midi dress with a black denim jacket
+wearing a dark green midi dress with a black denim jacket, small gold hoop earrings
 ```
 
-### Master-Ref-Bild (nur aus Text, ohne Foto)
+### Master-Ref-Bild erstellen (Gemini, Nours Foto hochladen)
 ```
-Character reference portrait: young woman about 21, warm light-olive skin, long dark brown softly wavy hair worn half-up, hazel eyes, small beauty mark on her right cheek, small gold hoop earrings, light makeup, friendly expression, beige barista apron over white t-shirt, front view head-and-shoulders, plain light grey background, soft studio light, photorealistic, natural skin texture, no text
+Use the person in the uploaded photo. Keep her face, hair color, hairstyle and skin tone exactly identical. Create a clean character reference image: front view head-and-shoulders portrait, friendly neutral expression, plain light grey background, soft even daylight studio light. She wears a beige barista apron over a white t-shirt and small gold hoop earrings. photorealistic, natural skin texture, no text
 ```
-→ So oft neu generieren, bis euch ein Gesicht gefällt. Dieses **eine** Bild ist dann **REF_Nour**.
+→ Speichern als **REF_Nour**. Tipp: Das Originalfoto ist ein dunkles Selfie mit Filter-Look. Ein neues Foto bei Tageslicht, frontal und ohne Filter, ergibt konstantere Gesichter.
 
 ---
 

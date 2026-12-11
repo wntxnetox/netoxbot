@@ -32,10 +32,10 @@ Nach einem demütigenden Korb trifft der unsichere Moustapha auf den selbstbewus
 - **Konsistenz-Anker:** *„Captain Masr: junger Mann ca. 20, hell-olivfarbene Haut, voluminöse schwarze Locken, dichte gerade Brauen, dunkle intensive Augen, dünner Schnurrbart, kleiner Kinnbart, schwarzer Reptilien-Panzeranzug, gold-blauer Usekh-Kragen, großer leuchtend blauer Edelstein mit goldenem Falken auf der Brust, goldene Armschienen, Skarabäus-Gürtel, ohne Umhang und Maske.“*
 
 ### NOUR
-- **Alter:** Anfang 20, Architekturstudentin, jobbt im Café „Zaatar & Co.“
-- **Gesicht (fix):** lange dunkelbraune, leicht gewellte Haare, meist halb hochgesteckt, haselnussbraune Augen, kleines Muttermal an der rechten Wange, goldene Creolen.
+- **Alter:** ca. 20, Architekturstudentin, jobbt im Café „Zaatar & Co.“
+- **Gesicht (fix, laut Referenzfoto):** helle Haut mit rosigen Wangen, weiches ovales Gesicht, lange, voluminöse, wellige honigbraune Haare mit helleren Karamell-Spitzen, Mittelscheitel mit gesichtsumrahmenden Stufen, offen getragen, definierte dunkle Augenbrauen, dunkelbraune Augen, volle Lippen. Dazu kleine goldene Creolen.
 - **Outfit Ep. 1:** beige Café-Schürze über weißem Shirt. **Outfit Ep. 4–5:** dunkelgrünes Kleid mit schwarzer Jeansjacke (Abend der Eröffnungsfeier).
-- **Konsistenz-Anker:** *„Nour: junge Frau Anfang 20, lange dunkelbraune gewellte Haare halb hochgesteckt, haselnussbraune Augen, Muttermal rechte Wange, goldene Creolen.“*
+- **Konsistenz-Anker:** *„Nour: junge Frau ca. 20, helle Haut, rosige Wangen, lange voluminöse wellige honigbraune Haare mit Mittelscheitel, offen, dunkle Brauen, dunkelbraune Augen, volle Lippen, kleine goldene Creolen.“*
 
 ### SPIDER-MAN
 - Klassischer rot-blauer Anzug, Maske immer auf. Kurzer Gastauftritt, leicht schnippisch und freundlich. Spricht viel, auch mitten in ernsten Momenten.
@@ -870,7 +870,7 @@ Mal sehen. Ich hab gerade viel zu tun.
 | Libnan-Man-Anzug | Schwarzer Panzeranzug · silbergrauer Umhang mit L-Schulterschließen · großes silbernes **Fraktur-L** · L-Gürtelschnalle · keine Maske |
 | Captain-Masr-Anzug | Schwarz · gold-blauer Usekh-Kragen · **blauer Edelstein mit goldenem Falken** · goldene Armschienen · Skarabäus-Gürtel · kein Umhang · keine Maske |
 | Captain Masr | Voluminöse schwarze Locken, dünner Schnurrbart, kleiner Kinnbart · zivil: schwarzes Henley, Lederjacke, goldene Uhr, Sonnenbrille |
-| Nour | Muttermal **rechte** Wange, goldene Creolen; Ep. 4–5: grünes Kleid und schwarze Jeansjacke |
+| Nour | Lange wellige honigbraune Haare, offen, Mittelscheitel, goldene Creolen; Ep. 4–5: grünes Kleid und schwarze Jeansjacke |
 | Spider-Man | Klassischer rot-blauer Anzug, Maske immer auf |
 | Ghule | Grau, ca. 2 m, Krallen, grün leuchtende Augen |
 | Requisiten-Running-Gags | Die zerdrückte Rose (Ep. 1 → Ep. 5), Khaled isst immer etwas, Khaleds Spielzeug-Walkie-Talkie |
