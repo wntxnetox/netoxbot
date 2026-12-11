@@ -35,7 +35,7 @@ for s in SPACES:
     stage = (info or {}).get("runtime", {}).get("stage", f"HTTP {code}")
     try:
         from gradio_client import Client
-        Client(s, hf_token=TOKEN or "hf_placeholder_replaced_by_proxy", verbose=False).view_api(print_info=False)
+        Client(s, token=TOKEN or "hf_placeholder_replaced_by_proxy", verbose=False).view_api(print_info=False)
         api = "Schnittstelle erreichbar"
     except Exception as e:  # noqa: BLE001
         api = f"Schnittstelle NICHT erreichbar: {type(e).__name__}: {str(e)[:120]}"

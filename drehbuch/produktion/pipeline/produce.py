@@ -29,7 +29,7 @@ class QuotaExceeded(Exception):
 
 def _client(space):
     from gradio_client import Client
-    return Client(space, hf_token=HF_TOKEN, verbose=False)
+    return Client(space, token=HF_TOKEN, verbose=False)
 
 
 def _call(space, *args, **kw):
