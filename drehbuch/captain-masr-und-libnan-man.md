@@ -12,22 +12,24 @@ Nach einem demütigenden Korb trifft der unsichere Moustapha auf den selbstbewus
 
 ## FIGUREN- & KOSTÜM-BIBEL (Konsistenz-Referenz für ALLE Szenen)
 
-> Diese Beschreibungen gelten in jeder Szene unverändert. Bei KI-Video, Storyboards oder Casting immer den jeweiligen **Konsistenz-Anker** wortgleich verwenden. Alle Gesichtsmerkmale sind Vorschläge und an die echten Darsteller anpassbar. Wichtig ist nur, dass sie danach nie mehr wechseln.
+> Diese Beschreibungen gelten in jeder Szene unverändert. Moustapha, Libnan Man und Captain Masr basieren auf den hochgeladenen Referenzfotos. Die ausführliche visuelle Bibel mit Prompt-Bausteinen steht in `produktion/01-visuelle-produktionsbibel.md`.
 
 ### MOUSTAPHA / LIBNAN MAN
-- **Alter:** Anfang 20
-- **Gesicht (fix):** ovales Gesicht, warme braune Augen, dichte dunkle Augenbrauen, gerade Nase, kleine Narbe über der linken Augenbraue, olivfarbener Teint.
-- **Vorher (Ep. 1–2):** zerzauste dunkle Locken, ungepflegter Flaumbart, gebeugte Haltung, ausgeleierter grauer Hoodie, Jogginghose, abgelaufene weiße Sneaker, Kopfhörer um den Hals.
-- **Nachher (ab Ep. 3, Ende):** gleiche Gesichtszüge und Narbe, aber kurzer Skin-Fade mit Locken oben, scharf getrimmter Vollbart, aufrechte Haltung, breitere Schultern, klarer Blick.
-- **Superheldenanzug:** mattschwarzer, eng anliegender Taktikanzug mit feiner Wabenstruktur; **silberner Umhang** (metallisch schimmernd, bis zu den Waden); **markantes silbernes L-Emblem** groß auf der Brust, kantig, mit dünnem schwarzem Rand; schwarze Handschuhe und Stiefel mit silbernen Kappen; schmaler silberner Gürtel. **Keine Maske**, das Gesicht bleibt sichtbar.
-- **Konsistenz-Anker:** *„Libnan Man: junger Mann Anfang 20, ovales Gesicht, braune Augen, dichte dunkle Brauen, Narbe über linker Braue, kurzer Skin-Fade mit Locken oben, getrimmter Vollbart, mattschwarzer Anzug, silberner Umhang, großes silbernes kantiges L-Emblem auf der Brust, ohne Maske.“*
+- **Alter:** ca. 18–20
+- **Gesicht (fix, laut Referenzfoto):** schmales Gesicht, hell-olivfarbener Teint, dunkelbraune Augen, dichte dunkle Augenbrauen, gerade Nase, dünner, leicht flaumiger Schnurrbart.
+- **Wiedererkennungsmerkmal:** **die Brille.** Vorher: schwarze, rechteckige Kunststoffbrille. Nachher und im Anzug: dünne, transparente Pilotenbrille mit feinem Metallrand.
+- **Vorher (Ep. 1–2):** dunkle, schulterlange, leicht wellige und ungepflegte Haare, gebeugte Haltung, ausgeleierter grauer Hoodie, Jogginghose, abgelaufene weiße Sneaker, Kopfhörer um den Hals.
+- **Requisit:** sein selbstgebasteltes „Libanon-Helden“-Kostüm (blaues Langarmshirt, aufgenähter Patch mit Zeder und roten Streifen, roter Umhang, rot-weiße Kufiya). Es hängt in Ep. 1 an seiner Zimmertür, als heimlicher Traum.
+- **Nachher (ab Barbershop, Ep. 3):** gleiche Gesichtszüge, kurze, definierte schwarze Locken, gepflegter Kinnbart (Wangen glatt), kleine Ohrstecker, Pilotenbrille, aufrechte Haltung, breitere Schultern.
+- **Superheldenanzug (laut Referenzbild):** schwarzer, leicht strukturierter Panzer-Bodysuit mit silbernen Kantenlinien und modellierten Bauchmuskeln; **großes silbernes L-Emblem in Frakturschrift** auf der Brust; **silbergrauer Umhang**, an beiden Schultern mit runden schwarz-silbernen „L“-Schließen befestigt; schwarzer Gürtel mit runder „L“-Schnalle; schwarze Handschuhe und Armschienen mit Silberakzenten. **Keine Maske**, die Pilotenbrille bleibt auf.
+- **Konsistenz-Anker:** *„Libnan Man: junger Mann ca. 20, hell-olivfarbene Haut, kurze schwarze Locken, dünne transparente Pilotenbrille, gepflegter Kinnbart, schwarzer Panzeranzug mit silbernen Linien, großes silbernes Fraktur-L auf der Brust, silbergrauer Umhang mit runden L-Schulterschließen, L-Gürtelschnalle, ohne Maske.“*
 
 ### CAPTAIN MASR
-- **Alter:** Mitte/Ende 20
-- **Gesicht (fix):** markante Kieferpartie, dunkle, intensive Augen, kurz geschnittene schwarze Haare mit sauberem Seitenscheitel, gepflegter kurzer Bart, selbstbewusstes halbes Lächeln. *(An dich als Darsteller anpassen und dann nie mehr ändern.)*
-- **Zivil:** schwarzes Hemd, goldene Uhr, schwarze Lederjacke, Sonnenbrille, die er in jeder Szene dramatisch abnimmt.
-- **Superheldenanzug:** ägyptisch inspirierter **schwarz-goldener** Panzeranzug: schwarze Basis, goldene Linien im Stil von Hieroglyphen-Ornamenten an Armen und Beinen, breiter goldener Schulterkragen nach Art eines pharaonischen Usekh-Kragens, goldene Armreifen, und in der Mitte der Brust ein **großer blauer Edelstein** (lapislazuliblau, leuchtet bei Kraftanwendung). Kein Umhang. **Keine Maske.**
-- **Konsistenz-Anker:** *„Captain Masr: Mann Mitte/Ende 20, markanter Kiefer, dunkle intensive Augen, kurze schwarze Haare mit Seitenscheitel, kurzer gepflegter Bart, schwarz-goldener ägyptischer Panzeranzug, goldener Pharaonenkragen, goldene Hieroglyphen-Ornamente, großer leuchtend blauer Edelstein auf der Brust, ohne Maske.“*
+- **Alter:** ca. 20
+- **Gesicht (fix, laut Referenzfoto):** schmales, ovales Gesicht mit klarer Kinnlinie, hell-olivfarbener bis leicht gebräunter Teint, **voluminöse, dichte schwarze Locken** (oben länger, seitlich kürzer), dichte, gerade dunkle Augenbrauen, dunkelbraune, intensive Augen, gerade Nase, volle Lippen, **dünner Schnurrbart** und **kleiner Kinnbart**, ernster, leicht arroganter Blick.
+- **Zivil:** schwarzes Henley-Hemd mit Knopfleiste, schwarze Lederjacke, goldene Uhr, Sonnenbrille, die er in jeder Szene dramatisch abnimmt.
+- **Superheldenanzug (laut Referenzbild):** schwarzer Bodysuit mit Reptilienleder-Struktur und modellierten Bauchmuskeln; **breiter Usekh-Pharaonenkragen** aus abwechselnd goldenen und königsblauen Segmenten; mitten auf der Brust ein **großer, runder, leuchtend blauer Edelstein**, eingefasst von einem goldenen geflügelten Falken; goldene, skulptierte Schulterpanzer mit blauen Einlagen; goldene Armschienen mit Lapislazuli-Einlagen; Gürtel mit **goldenem geflügeltem Skarabäus**; vorne ein Lendenpaneel mit Hieroglyphen. Kein Umhang. **Keine Maske.**
+- **Konsistenz-Anker:** *„Captain Masr: junger Mann ca. 20, hell-olivfarbene Haut, voluminöse schwarze Locken, dichte gerade Brauen, dunkle intensive Augen, dünner Schnurrbart, kleiner Kinnbart, schwarzer Reptilien-Panzeranzug, gold-blauer Usekh-Kragen, großer leuchtend blauer Edelstein mit goldenem Falken auf der Brust, goldene Armschienen, Skarabäus-Gürtel, ohne Umhang und Maske.“*
 
 ### NOUR
 - **Alter:** Anfang 20, Architekturstudentin, jobbt im Café „Zaatar & Co.“
@@ -138,7 +140,7 @@ Habibi, warum so traurig? Iss! Du bist zu dünn. Und gleichzeitig zu weich. Wie 
 Tante, was ist falsch mit mir?
 
 **TANTE SAMIRA**
-Nichts! Du bist perfekt! *(Pause)* Vielleicht die Haare. Und die Haltung. Und die Kleidung. Und dass du mit 22 noch „Pokémon“ als Hobby angibst. Aber sonst perfekt!
+Nichts! Du bist perfekt! *(Pause)* Vielleicht die Haare. Und die Haltung. Und die Kleidung. Und dass du mit fast 20 noch „Pokémon“ als Hobby angibst. Aber sonst perfekt!
 
 *Moustapha legt den Kopf auf den Tisch.*
 
@@ -146,7 +148,7 @@ Nichts! Du bist perfekt! *(Pause)* Vielleicht die Haare. Und die Haltung. Und di
 
 ### 5 · INT. MOUSTAPHAS ZIMMER – NACHT
 
-*Moustapha liegt im Bett und scrollt am Handy. Er tippt: „Wie wird man attraktiver“. Hunderte widersprüchliche Videos. Ein Typ schreit ihn an, er solle Eiswürfel essen. Eine Frau verkauft Gesichtsmasken aus Schneckenschleim.*
+*An der Zimmertür hängt sein selbstgebasteltes Helden-Kostüm: blaues Shirt, Patch mit Zeder, roter Umhang, Kufiya. Moustapha liegt im Bett und scrollt am Handy. Er tippt: „Wie wird man attraktiver“. Hunderte widersprüchliche Videos. Ein Typ schreit ihn an, er solle Eiswürfel essen. Eine Frau verkauft Gesichtsmasken aus Schneckenschleim.*
 
 **MOUSTAPHA** *(zu sich)*
 Ich weiß nicht mal, wo ich anfangen soll …
@@ -337,7 +339,7 @@ Der Erfolg schläft nicht. Willkommen zu deinem Ascension-Programm. Phase eins: 
 
 ### 3 · INT. BARBERSHOP – TAG – NACH DER MONTAGE
 
-*Moustapha dreht sich auf dem Stuhl zum Spiegel. **NACHHER-LOOK:** Skin-Fade, Locken oben, scharf getrimmter Vollbart, Narbe über der linken Braue gut sichtbar. Breitere Schultern unter einem schlichten schwarzen T-Shirt.*
+*Moustapha dreht sich auf dem Stuhl zum Spiegel. **NACHHER-LOOK:** kurze, definierte schwarze Locken, gepflegter Kinnbart, und statt der schwarzen Kastenbrille trägt er jetzt eine dünne, transparente Pilotenbrille. Breitere Schultern unter einem schlichten schwarzen T-Shirt.*
 
 *Stille.*
 
@@ -445,7 +447,7 @@ Okay, okay. Zieh ihn an, bevor ich auch noch weinen muss.
 
 ### 6 · INT. DIE KAMMER – KURZ DANACH
 
-*Rauch steigt aus einer Nebelmaschine. Aus dem Rauch tritt **LIBNAN MAN**: schwarzer Anzug, silberner Umhang weht, L-Emblem auf der Brust. Das Gesicht ist das von Moustapha: Fade, Bart, die Narbe über der linken Braue.*
+*Rauch steigt aus einer Nebelmaschine. Aus dem Rauch tritt **LIBNAN MAN**: schwarzer Anzug, silberner Umhang weht, L-Emblem auf der Brust. Das Gesicht ist das von Moustapha: kurze Locken, Kinnbart, die Pilotenbrille.*
 
 *Er stellt sich neben Captain Masr. Schwarz-Gold neben Schwarz-Silber. Heldenpose. Kamerafahrt um beide herum.*
 
@@ -737,7 +739,7 @@ AAAAH!
 **NOUR** *(atemlos)*
 Wer … wer bist du?
 
-*Er sieht sie an. Nah. Die Narbe über der linken Braue im Licht. Sie kneift die Augen zusammen.*
+*Er sieht sie an. Nah. Die Stadtlichter spiegeln sich in seiner dünnen Pilotenbrille. Sie kneift die Augen zusammen.*
 
 **NOUR (CONT'D)**
 … kenne ich dich?
@@ -825,7 +827,7 @@ Iss erst mal auf.
 
 ### 9 · TAG-SZENE (NACH DEM ABSPANN) · INT. CAFÉ „ZAATAR & CO.“ – TAG
 
-*Moustapha (Zivil) kommt herein. Nour steht hinter der Theke, ein Pflaster an der Hand. Sie sieht ihn an. Ihr Blick bleibt an der Narbe über seiner linken Augenbraue hängen.*
+*Moustapha (Zivil) kommt herein. Nour steht hinter der Theke, ein Pflaster an der Hand. Sie sieht ihn an. Ihr Blick bleibt an seiner dünnen Pilotenbrille hängen, genau so eine hatte der Held auf dem Turm.*
 
 **NOUR**
 Schwarzer Kaffee, zum Mitnehmen?
@@ -862,12 +864,12 @@ Mal sehen. Ich hab gerade viel zu tun.
 
 | Element | Fix in jeder Szene |
 |---|---|
-| Moustaphas Narbe | Immer über der **linken** Augenbraue, vorher und nachher |
-| Moustapha vorher | Grauer Hoodie, zerzauste Locken, Flaumbart, gebeugt (nur Ep. 1–2 und Anfang Ep. 3) |
-| Moustapha nachher | Skin-Fade mit Locken oben, getrimmter Vollbart, aufrecht (ab Barbershop, Ep. 3) |
-| Libnan-Man-Anzug | Mattschwarz · silberner Umhang · großes kantiges silbernes **L** auf der Brust · keine Maske |
-| Captain-Masr-Anzug | Schwarz-gold · Pharaonenkragen · Hieroglyphen-Ornamente · **blauer Edelstein** auf der Brust · kein Umhang · keine Maske |
-| Captain Masr zivil | Schwarzes Hemd, Lederjacke, goldene Uhr, Sonnenbrille |
+| Moustaphas Brille | Vorher: schwarze rechteckige Brille · Nachher und im Anzug: dünne transparente Pilotenbrille |
+| Moustapha vorher | Grauer Hoodie, schulterlange ungepflegte Haare, Flaumschnurrbart, schwarze Brille, gebeugt (nur Ep. 1–2 und Anfang Ep. 3) |
+| Moustapha nachher | Kurze schwarze Locken, Kinnbart, Pilotenbrille, aufrecht (ab Barbershop, Ep. 3) |
+| Libnan-Man-Anzug | Schwarzer Panzeranzug · silbergrauer Umhang mit L-Schulterschließen · großes silbernes **Fraktur-L** · L-Gürtelschnalle · keine Maske |
+| Captain-Masr-Anzug | Schwarz · gold-blauer Usekh-Kragen · **blauer Edelstein mit goldenem Falken** · goldene Armschienen · Skarabäus-Gürtel · kein Umhang · keine Maske |
+| Captain Masr | Voluminöse schwarze Locken, dünner Schnurrbart, kleiner Kinnbart · zivil: schwarzes Henley, Lederjacke, goldene Uhr, Sonnenbrille |
 | Nour | Muttermal **rechte** Wange, goldene Creolen; Ep. 4–5: grünes Kleid und schwarze Jeansjacke |
 | Spider-Man | Klassischer rot-blauer Anzug, Maske immer auf |
 | Ghule | Grau, ca. 2 m, Krallen, grün leuchtende Augen |
